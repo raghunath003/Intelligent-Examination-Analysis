@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+PyPDF2
+pdfplumber
+scikit-learn
+matplotlib
+seaborn
+reportlab
